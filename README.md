@@ -1,4 +1,4 @@
-<img width="107" height="148" alt="image" src="https://github.com/user-attachments/assets/697e266f-0d97-4ab3-ae4f-169aacc908d1" /># Landing page Lume Advocacia
+# Landing page Lume Advocacia
 
 Projeto conceitual de uma landing page jurídica sobre salário-maternidade, desenvolvido em HTML, CSS e JavaScript puros para apresentação em portfólio.
 
